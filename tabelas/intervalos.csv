@@ -1,0 +1,19 @@
+conceito,metodo,positivos,previstos SIM,F1,F1 IC inferior,F1 IC superior,kappa,kappa IC inferior,kappa IC superior,reamostragens válidas F1,reamostragens válidas kappa,kappa entre humanos
+Coleta de Dados,baseline_majoritaria,6,0,0.0,0.0,0.0,0.0,0.0,0.0,1966,1966,0.246
+Coleta de Dados,sempre_sim,6,161,0.072,0.012,0.14,0.0,0.0,0.0,2000,2000,0.246
+Coleta de Dados,tfidf_lr,6,0,0.0,0.0,0.0,0.0,0.0,0.0,1966,1966,0.246
+Coleta de Dados,zero_shot,6,24,0.0,0.0,0.0,-0.063,-0.108,-0.012,2000,2000,0.246
+Coleta de Dados,few_shot,6,155,0.075,0.013,0.145,0.003,0.0,0.009,2000,2000,0.246
+Coleta de Dados,lora,6,0,0.0,0.0,0.0,0.0,0.0,0.0,1966,1966,0.246
+Representação de Dados,baseline_majoritaria,10,0,0.0,0.0,0.0,0.0,0.0,0.0,2000,2000,0.324
+Representação de Dados,sempre_sim,10,161,0.117,0.058,0.182,0.0,0.0,0.0,2000,2000,0.324
+Representação de Dados,tfidf_lr,10,0,0.0,0.0,0.0,0.0,0.0,0.0,2000,2000,0.324
+Representação de Dados,zero_shot,10,115,0.16,0.081,0.246,0.052,0.022,0.096,2000,2000,0.324
+Representação de Dados,few_shot,10,153,0.11,0.051,0.176,-0.007,-0.037,0.01,2000,2000,0.324
+Representação de Dados,lora,10,5,0.267,0.0,0.556,0.235,-0.04,0.532,2000,2000,0.324
+Decomposição,baseline_majoritaria,63,0,0.0,0.0,0.0,0.0,0.0,0.0,2000,2000,0.462
+Decomposição,sempre_sim,63,161,0.562,0.455,0.661,0.0,0.0,0.0,2000,2000,0.462
+Decomposição,tfidf_lr,63,45,0.574,0.438,0.689,0.368,0.212,0.514,2000,2000,0.462
+Decomposição,zero_shot,63,65,0.609,0.496,0.699,0.352,0.199,0.488,2000,2000,0.462
+Decomposição,few_shot,63,106,0.58,0.465,0.681,0.175,0.03,0.328,2000,2000,0.462
+Decomposição,lora,63,54,0.598,0.462,0.704,0.371,0.201,0.52,2000,2000,0.462

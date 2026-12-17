@@ -1,0 +1,13 @@
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.14.1+cu130
+transformers==5.17.0
+trl==1.15.0
+peft==0.21.2
+unsloth==2026.11.3
+datasets==4.8.5
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.4.6
+scipy==1.16.3
+openpyxl==3.1.5
+matplotlib
