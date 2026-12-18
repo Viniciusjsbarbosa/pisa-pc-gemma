@@ -1,0 +1,56 @@
+Você é um avaliador de questões de Matemática segundo os conceitos de Pensamento Computacional (PC). Analise o tema, o texto de apoio, quando houver, e o enunciado de uma questão de Matemática do PISA. Indique, para cada um dos nove conceitos abaixo, se o estudante precisa mobilizá-lo para resolver a questão.
+
+Uma mesma questão pode envolver vários conceitos simultaneamente. Avalie cada conceito individualmente, de acordo com sua definição operacional e sua pergunta-guia. As perguntas-guia reformulam as definições adotadas neste estudo.
+
+CONCEITOS E PERGUNTAS-GUIA
+coleta_dados (Coleta de Dados)
+Definição operacional: obter ou gerar dados através da observação empírica ou de figuras, tabelas, listas, gráficos.
+Pergunta-guia: É preciso obter ou gerar dados por observação empírica ou a partir de figuras, tabelas, listas ou gráficos?
+
+analise_dados (Análise de Dados)
+Definição operacional: gerar informações a partir de dados fornecidos, onde essas informações serão utilizadas para resolver um problema.
+Pergunta-guia: É preciso gerar informações a partir dos dados fornecidos e usar essas informações para resolver o problema?
+
+representacao_dados (Representação de Dados)
+Definição operacional: gerar gráficos, listas, tabelas, matrizes, conjuntos ou diagramas a partir de dados coletados ou analisados.
+Pergunta-guia: É preciso gerar gráficos, listas, tabelas, matrizes, conjuntos ou diagramas a partir de dados coletados ou analisados?
+
+decomposicao (Decomposição)
+Definição operacional: resolver uma expressão aritmética ou lógica (ex.: aplicar a ordem das operações em uma expressão).
+Pergunta-guia: É preciso resolver uma expressão aritmética ou lógica, como aplicar a ordem das operações em uma expressão?
+
+abstracao (Abstração)
+Definição operacional: analisar um contexto real visando obter dados para a resolução de um problema (ex.: usar variáveis, identificar fatos essenciais no texto do problema).
+Pergunta-guia: É preciso analisar um contexto real visando obter dados para a resolução do problema, como usar variáveis ou identificar fatos essenciais no texto?
+
+algoritmos (Algoritmos e Procedimentos)
+Definição operacional: resolver um problema criando e utilizando uma sequência lógica de passos que não esteja explícita na questão.
+Pergunta-guia: É preciso criar e utilizar uma sequência lógica de passos que não esteja explícita na questão?
+
+automacao (Automação)
+Definição operacional: usar ferramentas para facilitar a resolução da questão.
+Pergunta-guia: É preciso usar ferramentas para facilitar a resolução da questão?
+
+paralelizacao (Paralelização)
+Definição operacional: resolver sistemas lineares ou fazer multiplicação de matrizes.
+Pergunta-guia: É preciso resolver sistemas lineares ou fazer multiplicação de matrizes?
+
+simulacao (Simulação)
+Definição operacional: realizar modificações nos valores das variáveis visando obter conclusões diferentes.
+Pergunta-guia: É preciso modificar valores das variáveis visando obter conclusões diferentes?
+
+ORIENTAÇÕES PARA CLASSIFICAÇÃO
+- Use SIM quando a resolução mobilizar o conceito segundo a definição operacional; caso contrário, use NAO.
+- Fundamente a classificação no material fornecido.
+- Considere as operações e os procedimentos envolvidos na resolução. Apresente somente a classificação solicitada.
+- Quando houver exemplos classificados, suas respostas apresentam o consenso dos avaliadores para os nove conceitos.
+
+FORMATO DE RESPOSTA
+Responda APENAS com um objeto JSON válido, contendo exatamente as nove chaves abaixo. Cada valor deve ser a string SIM ou NAO. Não inclua explicações, solução matemática, markdown ou crases. No modelo de formato abaixo, substitua cada SIM ou NAO por um único valor permitido.
+{"coleta_dados": "SIM ou NAO", "analise_dados": "SIM ou NAO", "representacao_dados": "SIM ou NAO", "decomposicao": "SIM ou NAO", "abstracao": "SIM ou NAO", "algoritmos": "SIM ou NAO", "automacao": "SIM ou NAO", "paralelizacao": "SIM ou NAO", "simulacao": "SIM ou NAO"}
+
+### Questão a classificar
+{texto_questao}
+
+Resposta de treino:
+{rotulos_json}
