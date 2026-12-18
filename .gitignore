@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+
+!/notebooks/
+!/notebooks/experimento_pisa.ipynb
+
+!/prompts/
+!/prompts/*.txt
+
+!/tabelas/
+!/tabelas/*.csv
